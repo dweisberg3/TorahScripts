@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parsha Quiz — Name That Parsha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Name That Parsha</h1>
+    <p class="tagline">A few words appear from somewhere in the Torah. Which parsha are they from?</p>
+
+    <section class="settings">
+      <label for="wordCount">Words to show</label>
+      <input id="wordCount" type="number" min="1" max="40" step="1" value="5" />
+      <button id="newBtn" type="button">New verse</button>
+    </section>
+
+    <section id="snippet" class="snippet" dir="rtl" lang="he"></section>
+
+    <p id="status" class="status"></p>
+
+    <section class="answer-row">
+      <label for="guess" class="sr-only">Your guess</label>
+      <select id="guess" disabled></select>
+      <button id="submitBtn" type="button" disabled>Guess (Enter)</button>
+      <button id="nextBtn" type="button" class="hidden">Next (Enter)</button>
+    </section>
+
+    <section id="result" class="result"></section>
+
+    <p id="score" class="score">Score: 0 / 0</p>
+
+    <footer class="note">
+      Hebrew text from <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a>.
+    </footer>
+  </main>
+
+  <script src="parshiot.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

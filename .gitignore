@@ -1,3 +1,7 @@
 *.txt
 *.html
 *.json
+__pycache__/
+
+# The parsha quiz is a web app; its HTML belongs in the repo.
+!parsha-quiz/index.html
